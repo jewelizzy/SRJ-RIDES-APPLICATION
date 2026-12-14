@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #102B4E;
+    --blue: #2476C8;
+    --light-blue: #EAF4FF;
+    --yellow: #FFC83D;
+    --white: #FFFFFF;
+    --text: #25364A;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 8%;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 26px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-login {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.welcome {
+    min-height: 80vh;
+    padding: 50px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.welcome-content {
+    max-width: 550px;
+}
+
+.tagline {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.welcome h1 {
+    color: var(--navy);
+    font-size: clamp(48px, 7vw, 76px);
+    line-height: 1.08;
+    margin: 22px 0;
+}
+
+.welcome h1 span {
+    color: var(--blue);
+}
+
+.welcome-content > p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #64748B;
+    margin-bottom: 28px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--navy);
+    text-decoration: none;
+    padding: 16px 32px;
+    border-radius: 10px;
+    font-weight: 800;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    background: #F4B91F;
+}
+
+.existing-account {
+    margin-top: 22px;
+    font-size: 14px !important;
+}
+
+.existing-account a {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+.welcome-visual {
+    width: 390px;
+    min-height: 390px;
+    border-radius: 50%;
+    background: var(--light-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.ride-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--yellow);
+    display: grid;
+    place-items: center;
+    font-size: 38px;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.welcome-visual h2 {
+    color: var(--navy);
+    font-size: 19px;
+}
+
+.welcome-visual p {
+    margin-top: 10px;
+    color: #64748B;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .welcome {
+        min-height: auto;
+        padding: 50px 7%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .welcome-visual {
+        width: min(300px, 85vw);
+        min-height: 300px;
+    }
+
+    .ride-circle {
+        width: 115px;
+        height: 115px;
+    }
+}
